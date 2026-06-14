@@ -13,6 +13,13 @@
   <img src="https://img.shields.io/badge/CORE-INTELLIGENT%20SYSTEMS-00FF66?style=for-the-badge&labelColor=000000&logoColor=00FF66" />
 </p>
 
+<p align="center">
+  <!-- Botón Destacado al Portafolio Personal -->
+  <a href="https://ferchasruizc.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-000000?style=for-the-badge&logo=google-chrome&logoColor=00FF66&labelColor=000000" alt="Portafolio Web"/>
+  </a>
+</p>
+
 ---
 
 <div align="left">
@@ -24,7 +31,7 @@
 
 * 🚀 **Proyectos actuales:** Desplegando **Ephelia**, una plataforma de comercio electrónico orientada a productos de diseño personalizados.
 * 🛠️ **Infraestructura:** Despliegue y optimización de servidores VPS mediante herramientas automatizadas y arquitecturas estables.
-* 💬 **Tech Stack de Preferencia:** Dominio del ecosistema TALL (Tailwind, Alpine.js, Laravel, Livewire) y desarrollo con React.
+* 💬 **Tech Stack de Preferencia:** Dominio del ecosistema TALL (Tailwind, Alpine.js, Laravel, Livewire) y desarrollo multiplataforma con React y Flutter.
 
 ---
 
@@ -35,40 +42,40 @@
 
 <img alt="Coding Matrix" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right" width="300" style="border-radius: 10px; border: 2px solid #00FF66"/>
 
-#### 💻 Frameworks & Frontend
+#### 💻 Frameworks, Frontend & Mobile
   
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Alpine.js](https://img.shields.io/badge/alpine.js-%238BC0D0.svg?style=for-the-badge&logo=alpine.js&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
 
 #### 🗃️ Lenguajes de Programación & Backend
   
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 
 #### 🗄️ Infraestructura & Bases de Datos
   
 ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23ffca28.svg?style=for-the-badge&logo=firebase&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
 #### ⚙️ Entornos & Herramientas de Desarrollo
   
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![DBeaver](https://img.shields.io/badge/dbeaver-%23382923.svg?style=for-the-badge&logo=dbeaver&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Thunder Client](https://img.shields.io/badge/Thunder_Client-%23007acc.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Netlify](https://img.shields.io/badge/netlify-%2300C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)
-![Antigravity](https://img.shields.io/badge/antigravity-%2300FF66.svg?style=for-the-badge&logo=python&logoColor=black)
 
 <br clear="right"/>
 
@@ -76,7 +83,7 @@
 
 <div align="left">
   <!-- Título Animado Letra por Letra -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=00FF66&size=22&center=false&vCenter=true&height=40&width=400&lines=%2F%2F+GR%C3%81FICAS+DIGITALES" alt="Graficas"></img>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=00FF66&size=22&center=false&vCenter=true&height=40&width=400&lines=%2F%2F+GRAFICAS+DIGITALES" alt="Graficas"></img>
 </div>
 
 <p align="center">
@@ -108,7 +115,6 @@
 <a href="https://linkedin.com/in/fernandoruizcuellar/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=Linkedin&logoColor=00FF66&labelColor=000000"/></a>
 <a href="mailto:ferchas2015@gmail.com"><img src="https://img.shields.io/badge/SECURE_MAIL-000000?style=for-the-badge&logo=Gmail&logoColor=00FF66&labelColor=000000"/></a>
 </p>
----
 <div align="center">
   🔒 <code>Terminal stable. Connection closed.</code> <br/>
   &copy; 2026 ferchas293855
