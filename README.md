@@ -15,7 +15,7 @@
 
 <p align="center">
   <!-- Botón Destacado al Portafolio Personal -->
-  <a href="https://ferchasruizc.netlify.app" target="_blank">
+  <a href="https://ferruizc.netlify.app" target="_blank">
     <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-000000?style=for-the-badge&logo=google-chrome&logoColor=00FF66&labelColor=000000" alt="Portafolio Web"/>
   </a>
 </p>
